@@ -1,6 +1,6 @@
 # SignLingo 
 
-## Learn ASL, one sign at a time
+## Learn ASL, one sign at a time - Created for SheHacks10+
 
 ### The Problem: 
 ASL classes aren't often accessible leading users to rely on online resources to learn ASL through Youtube videos and static images.
